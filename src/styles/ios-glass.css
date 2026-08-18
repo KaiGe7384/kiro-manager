@@ -696,7 +696,7 @@ html.dark .chat-input-container {
 .account-detail-modal,
 .ui-modal,
 .lite-modal,
-[class*="modal"] {
+.local-ui-modal {
   -webkit-backdrop-filter: var(--glass-blur);
   backdrop-filter: var(--glass-blur);
 }

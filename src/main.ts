@@ -1,5 +1,8 @@
 import './styles.css'
 import { AccountManager } from './account-manager'
+import { initializeLocalUi } from './ui/local-ui'
+
+initializeLocalUi()
 
 // 初始化账号管理器
 const app = document.getElementById('app')
