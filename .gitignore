@@ -52,6 +52,8 @@ Thumbs.db
 *.db
 *.sqlite
 *.sqlite3
+accounts.json
+.private/
 
 # Environment
 .env

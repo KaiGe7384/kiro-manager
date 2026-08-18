@@ -4,9 +4,9 @@
   <img src="src/assets/logo.svg" alt="Kiro Manager Logo" width="120" height="120">
   <p>一个现代化的 Kiro 账号管理工具</p>
   
-  [![GitHub Stars](https://img.shields.io/github/stars/huey1in/kiro-manager?style=flat-square&logo=github)](https://github.com/huey1in/kiro-manager)
-  [![GitHub Forks](https://img.shields.io/github/forks/huey1in/kiro-manager?style=flat-square&logo=github)](https://github.com/huey1in/kiro-manager)
-  [![GitHub Release](https://img.shields.io/github/v/release/huey1in/kiro-manager?style=flat-square&logo=github)](https://github.com/huey1in/kiro-manager/releases)
+  [![GitHub Stars](https://img.shields.io/github/stars/KaiGe7384/kiro-manager?style=flat-square&logo=github)](https://github.com/KaiGe7384/kiro-manager)
+  [![GitHub Forks](https://img.shields.io/github/forks/KaiGe7384/kiro-manager?style=flat-square&logo=github)](https://github.com/KaiGe7384/kiro-manager)
+  [![GitHub Release](https://img.shields.io/github/v/release/KaiGe7384/kiro-manager?style=flat-square&logo=github)](https://github.com/KaiGe7384/kiro-manager/releases)
   [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 </div>
 
@@ -51,7 +51,7 @@
 
 ## 下载安装
 
-前往 [Releases](https://github.com/huey1in/kiro-manager/releases) 页面下载最新版本的安装包。
+前往 [Releases](https://github.com/KaiGe7384/kiro-manager/releases) 页面下载最新版本的安装包。
 
 
 ## 技术栈
@@ -98,7 +98,7 @@ MIT License
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=huey1in/kiro-manager&type=Date)](https://star-history.com/#huey1in/kiro-manager&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=KaiGe7384/kiro-manager&type=Date)](https://star-history.com/#KaiGe7384/kiro-manager&Date)
 
 ## 免责声明
 

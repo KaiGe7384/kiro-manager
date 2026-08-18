@@ -1,6 +1,6 @@
 import { openUrl } from '@tauri-apps/plugin-opener'
 
-export const REPOSITORY_URL = 'https://github.com/NeuraLabHQ/kiro-manager'
+export const REPOSITORY_URL = 'https://github.com/KaiGe7384/kiro-manager'
 
 export interface UpdateAsset {
   name: string

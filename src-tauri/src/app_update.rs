@@ -4,7 +4,7 @@ use serde::{Deserialize, Serialize};
 use std::path::PathBuf;
 use tokio::io::AsyncWriteExt;
 
-const REPO_OWNER: &str = "NeuraLabHQ";
+const REPO_OWNER: &str = "KaiGe7384";
 const REPO_NAME: &str = "kiro-manager";
 const FALLBACK_ASSET_NAME: &str = "kiro-manager-update";
 
