@@ -41,7 +41,7 @@ jobs:
           workspaces: './src-tauri -> target'
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
 
       - name: Build the app (with release)
         if: ${{ inputs.create_release }}
